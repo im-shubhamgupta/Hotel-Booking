@@ -1,0 +1,44 @@
+
+https://github.com/javigong/travel-nextjs-typescript-tailwind-mapbox-calendar-date-picker?utm_source=chatgpt.com
+
+
+
+https://github.com/SRayen/Booking-Clone-NextJS?utm_source=chatgpt.com
+
+https://github.com/Hamed-Hasan/Online-Booking-Management?utm_source=chatgpt.com
+
+https://github.com/CodeWithAlamin/The-Wild-Oasis-Booking?tab=readme-ov-file
+
+https://github.com/OthmaneNissoukin/nextjs-hotel-booking?tab=readme-ov-file#overview       #supabase
+
+
+https://cloud.mongodb.com/v2/666efadbe47f632b50543cd0#/overview
+
+
+
+
+first check
+    node -v
+    npm -v 
+    nodejs -v
+
+
+https://github.com/htoann/Hotel-Booking.git
+
+    This project uses:
+        Next.js (frontend)
+        Node.js + Express (backend)
+        MongoDB (NoSQL)
+        Admin panel + public booking
+
+
+
+⚙️ STEP 3: BACKEND SETUP (SERVER)
+
+
+    setup Mungodb and set into local
+
+    https://cloud.mongodb.com/v2/
+
+    set .env file       # nano .env file
+

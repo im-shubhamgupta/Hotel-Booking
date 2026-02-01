@@ -5,6 +5,7 @@
   "scripts": {
     "test": "eslint --fix **/src/",
     "heroku:add": "heroku git:remote -a",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm start --prefix client\"",
     "deploy:heroku": "git subtree push --prefix server heroku master"
   },
   "engines": {
